@@ -1,5 +1,5 @@
 Welcome to the DataRepProject2024 wiki! 
-This is the Uaser Manual
+This is the User Manual
 
 How to Use
 Browse Games:
