@@ -15,3 +15,6 @@ Update the game details in the form and submit.
 
 Delete a Game:
 On the Browse page, click the Delete button on a game card to remove it permanently.
+
+Innovation : 
+Added a star rating function that allows you to rate any game you have added and upon page refresh the games will be sorted in accordance to rating.
